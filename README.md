@@ -1967,6 +1967,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[vibeview/vibeview-agent](https://github.com/vibeview/skills/tree/main/skills/vibeview-agent)** - Run and test apps on cloud phones and real TVs
 - **[tony-sha/pressplot](https://github.com/tony-sha/pressplot/tree/main/skills/pressplot)** - Zero-dependency SVG charts and multi-chart HTML reports
 - **[lusor-ai/phone-cli](https://github.com/lusor-ai/phone-cli/tree/main/skills/phone)** - Control real iPhones (iOS 27+) and Androids via CLI
+- **[tony-sha/riglint](https://github.com/tony-sha/riglint/tree/main/skills/riglint)** - Audit agent rigs for context tax, collisions, and drift
 
 </details>
 
