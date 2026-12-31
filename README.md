@@ -1618,6 +1618,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[HopLittleBunny/write-like-me](https://github.com/HopLittleBunny/write-like-me/tree/main/skills/write-like-me)** - Drafts posts and emails from an editable writing profile
 - **[conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)** - Audits and rewrites text to remove AI writing patterns
 - **[zhangxun-ai/hongyan](https://github.com/zhangxun-ai/hongyan-mcp/blob/main/SKILL.md)** - Compare public creator engagement through the optional Hongyan browser extension
+- **[Rabbithole-llc/postkey-mcp](https://github.com/Rabbithole-llc/postkey-mcp)** - Automate Instagram DMs and schedule posts across 21 networks
 
 </details>
 
