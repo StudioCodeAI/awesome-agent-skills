@@ -2153,6 +2153,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[popnow-ai/popnow-skills](https://github.com/popnow-ai/popnow-skills)** - AI video, image, music, and speech generation with USD quotes
 - **[birdeye-so/birdeye-data-ai](https://github.com/birdeye-so/birdeye-data-ai/tree/main/packages/birdeye-skills)** - Official Birdeye Data skills for token and wallet research
 - **[taza-ae/dubai-property-skills](https://github.com/taza-ae/dubai-property-skills)** - Cited Dubai real estate fees, mortgage, and rent calculators
+- **[mozhenzhen/mozhenzhen](https://github.com/mozhenzhen/mozhenzhen-skill/tree/main/skills/mozhenzhen)** - Verify AI API relays, compare model prices and free quotas
 
 </details>
 
